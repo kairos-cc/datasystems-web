@@ -130,28 +130,77 @@
     <section class="max-w-4xl mx-auto px-6 pb-16">
         <h2 class="text-2xl font-bold mb-3 text-center">See It Run</h2>
         <p class="text-slate-400 text-center max-w-2xl mx-auto mb-8">One command checks your tools, cloud sign-in and workspaces, generates your project and validates it. Deploy, land demo data, and the Bronze, Silver and Gold pipeline runs end to end in about three minutes.</p>
-        <figure class="mb-10">
-            <a href="/assets/demo/init-deploy-run-v120.webp" target="_blank" rel="noopener"><img src="/assets/demo/init-deploy-run-v120.webp" alt="Terminal: ./init.sh checks tools, AWS and Databricks sign-in and the catalog, reviews dev, staging and prod, generates and validates the project; then databricks bundle deploy and bundle run finish with TERMINATED SUCCESS" width="1400" height="1227" loading="lazy" class="w-full rounded-2xl border border-slate-800 shadow-2xl"></a>
-            <figcaption class="text-center text-xs text-slate-500 mt-3"><code>./init.sh</code>, deploy and first run on a real Databricks workspace. Workspace URLs blurred.</figcaption>
-        </figure>
-        <div class="grid md:grid-cols-2 gap-8">
-            <figure>
-                <a href="/assets/demo/job-run-graph.webp" target="_blank" rel="noopener"><img src="/assets/demo/job-run-graph.webp" alt="Databricks job run graph: land_demo_files succeeded in 1m 10s, then refresh_pipeline succeeded in 1m 43s; run duration 2m 54s" width="1400" height="750" loading="lazy" class="w-full rounded-xl border border-slate-800 shadow-xl hover:border-teal-500/60 transition"></a>
-                <figcaption class="text-xs text-slate-500 mt-2">Orchestrated job: land demo files, then refresh the pipeline. Both tasks green.</figcaption>
-            </figure>
-            <figure>
-                <a href="/assets/demo/catalog-schema.webp" target="_blank" rel="noopener"><img src="/assets/demo/catalog-schema.webp" alt="Unity Catalog Explorer showing the generated schema with bronze_ingestion, silver_cleaning and gold_daily_metrics tables, a landing volume and two flows" width="1400" height="759" loading="lazy" class="w-full rounded-xl border border-slate-800 shadow-xl hover:border-teal-500/60 transition"></a>
-                <figcaption class="text-xs text-slate-500 mt-2">Unity Catalog: Bronze, Silver and Gold tables, a governed landing volume, all owned by your team.</figcaption>
-            </figure>
-            <figure>
-                <a href="/assets/demo/gold-net-revenue-chart.webp" target="_blank" rel="noopener"><img src="/assets/demo/gold-net-revenue-chart.webp" alt="SQL Editor query on gold_daily_metrics with a bar chart of net revenue by event type: purchases and subscriptions positive, refunds negative" width="1400" height="888" loading="lazy" class="w-full rounded-xl border border-slate-800 shadow-xl hover:border-teal-500/60 transition"></a>
-                <figcaption class="text-xs text-slate-500 mt-2">Gold layer, ready for BI: net revenue by event type, with refunds counted against revenue.</figcaption>
-            </figure>
-            <figure>
-                <a href="/assets/demo/bundle-yaml.webp" target="_blank" rel="noopener"><img src="/assets/demo/bundle-yaml.webp" alt="databricks.yml in VS Code defining variables, the medallion schema, a managed landing volume and a serverless pipeline" width="1400" height="1023" loading="lazy" class="w-full rounded-xl border border-slate-800 shadow-xl hover:border-teal-500/60 transition"></a>
-                <figcaption class="text-xs text-slate-500 mt-2">Everything is code you own: one bundle defines the schema, volume, pipeline and job.</figcaption>
-            </figure>
+        <div id="see-it-run" class="relative" aria-roledescription="carousel" aria-label="Screenshots of a full demo run">
+            <div class="kc-track flex overflow-x-auto snap-x snap-mandatory scroll-smooth gap-6 [scrollbar-width:none] [&::-webkit-scrollbar]:hidden" tabindex="0">
+                <figure class="kc-slide snap-center shrink-0 w-full" role="group" aria-roledescription="slide" aria-label="1 of 5">
+                    <div class="aspect-[16/10] bg-slate-950 rounded-2xl border border-slate-800 flex items-center justify-center overflow-hidden">
+                        <img src="/assets/demo/init-deploy-run-v120.webp" alt="Terminal: ./init.sh checks tools, AWS and Databricks sign-in and the catalog, reviews dev, staging and prod, generates and validates the project; then databricks bundle deploy and bundle run finish with TERMINATED SUCCESS" width="1400" height="1227" loading="eager" class="max-h-full max-w-full object-contain">
+                    </div>
+                    <figcaption class="text-center text-sm text-slate-400 mt-4 px-8"><code>./init.sh</code>, deploy and first run on a real Databricks workspace.</figcaption>
+                </figure>
+                <figure class="kc-slide snap-center shrink-0 w-full" role="group" aria-roledescription="slide" aria-label="2 of 5">
+                    <div class="aspect-[16/10] bg-slate-950 rounded-2xl border border-slate-800 flex items-center justify-center overflow-hidden">
+                        <img src="/assets/demo/job-run-graph.webp" alt="Databricks job run graph: land_demo_files succeeded in 1m 10s, then refresh_pipeline succeeded in 1m 43s; run duration 2m 54s" width="1400" height="750" loading="lazy" class="max-h-full max-w-full object-contain">
+                    </div>
+                    <figcaption class="text-center text-sm text-slate-400 mt-4 px-8">Orchestrated job: land demo files, then refresh the pipeline. Both tasks green in under three minutes.</figcaption>
+                </figure>
+                <figure class="kc-slide snap-center shrink-0 w-full" role="group" aria-roledescription="slide" aria-label="3 of 5">
+                    <div class="aspect-[16/10] bg-slate-950 rounded-2xl border border-slate-800 flex items-center justify-center overflow-hidden">
+                        <img src="/assets/demo/catalog-schema.webp" alt="Unity Catalog Explorer showing the generated schema with bronze_ingestion, silver_cleaning and gold_daily_metrics tables, a landing volume and two flows" width="1400" height="759" loading="lazy" class="max-h-full max-w-full object-contain">
+                    </div>
+                    <figcaption class="text-center text-sm text-slate-400 mt-4 px-8">Unity Catalog: Bronze, Silver and Gold tables and a governed landing volume, owned by your team.</figcaption>
+                </figure>
+                <figure class="kc-slide snap-center shrink-0 w-full" role="group" aria-roledescription="slide" aria-label="4 of 5">
+                    <div class="aspect-[16/10] bg-slate-950 rounded-2xl border border-slate-800 flex items-center justify-center overflow-hidden">
+                        <img src="/assets/demo/gold-net-revenue-chart.webp" alt="SQL Editor query on gold_daily_metrics with a bar chart of net revenue by event type: purchases and subscriptions positive, refunds negative" width="1400" height="888" loading="lazy" class="max-h-full max-w-full object-contain">
+                    </div>
+                    <figcaption class="text-center text-sm text-slate-400 mt-4 px-8">Gold layer, ready for BI: net revenue by event type, with refunds counted against revenue.</figcaption>
+                </figure>
+                <figure class="kc-slide snap-center shrink-0 w-full" role="group" aria-roledescription="slide" aria-label="5 of 5">
+                    <div class="aspect-[16/10] bg-slate-950 rounded-2xl border border-slate-800 flex items-center justify-center overflow-hidden">
+                        <img src="/assets/demo/bundle-yaml.webp" alt="databricks.yml in VS Code defining variables, the medallion schema, a managed landing volume and a serverless pipeline" width="1400" height="1023" loading="lazy" class="max-h-full max-w-full object-contain">
+                    </div>
+                    <figcaption class="text-center text-sm text-slate-400 mt-4 px-8">Everything is code you own: one bundle defines the schema, volume, pipeline and job.</figcaption>
+                </figure>
+            </div>
+            <button type="button" class="kc-prev hidden md:flex absolute left-3 top-[42%] -translate-y-1/2 h-11 w-11 items-center justify-center rounded-full bg-slate-900/90 border border-slate-700 text-slate-200 hover:border-teal-400 hover:text-teal-300 transition disabled:opacity-30" aria-label="Previous screenshot">&#8249;</button>
+            <button type="button" class="kc-next hidden md:flex absolute right-3 top-[42%] -translate-y-1/2 h-11 w-11 items-center justify-center rounded-full bg-slate-900/90 border border-slate-700 text-slate-200 hover:border-teal-400 hover:text-teal-300 transition disabled:opacity-30" aria-label="Next screenshot">&#8250;</button>
+            <div class="flex justify-center gap-2 mt-5"><button type="button" class="kc-dot h-2.5 rounded-full transition-all w-6 bg-teal-400" aria-label="Show screenshot 1"></button><button type="button" class="kc-dot h-2.5 rounded-full transition-all w-2.5 bg-slate-600" aria-label="Show screenshot 2"></button><button type="button" class="kc-dot h-2.5 rounded-full transition-all w-2.5 bg-slate-600" aria-label="Show screenshot 3"></button><button type="button" class="kc-dot h-2.5 rounded-full transition-all w-2.5 bg-slate-600" aria-label="Show screenshot 4"></button><button type="button" class="kc-dot h-2.5 rounded-full transition-all w-2.5 bg-slate-600" aria-label="Show screenshot 5"></button></div>
+            <p class="text-center text-xs text-slate-500 mt-3">Real run, December 2026. Workspace URLs and IDs blurred.</p>
         </div>
+        <script>
+        (function () {
+          var root = document.getElementById('see-it-run'); if (!root) return;
+          var track = root.querySelector('.kc-track');
+          var slides = root.querySelectorAll('.kc-slide');
+          var dots = root.querySelectorAll('.kc-dot');
+          var prev = root.querySelector('.kc-prev'), next = root.querySelector('.kc-next');
+          var current = 0;
+          function go(i) {
+            i = Math.max(0, Math.min(slides.length - 1, i));
+            track.scrollTo({ left: slides[i].offsetLeft - track.offsetLeft, behavior: 'smooth' });
+          }
+          function update() {
+            current = Math.round(track.scrollLeft / (slides[0].offsetWidth + 24));
+            dots.forEach(function (d, i) {
+              d.classList.toggle('w-6', i === current); d.classList.toggle('bg-teal-400', i === current);
+              d.classList.toggle('w-2.5', i !== current); d.classList.toggle('bg-slate-600', i !== current);
+              d.setAttribute('aria-current', i === current ? 'true' : 'false');
+            });
+            prev.disabled = current === 0; next.disabled = current === slides.length - 1;
+          }
+          prev.addEventListener('click', function () { go(current - 1); });
+          next.addEventListener('click', function () { go(current + 1); });
+          dots.forEach(function (d, i) { d.addEventListener('click', function () { go(i); }); });
+          track.addEventListener('keydown', function (e) {
+            if (e.key === 'ArrowRight') { e.preventDefault(); go(current + 1); }
+            if (e.key === 'ArrowLeft') { e.preventDefault(); go(current - 1); }
+          });
+          var t; track.addEventListener('scroll', function () { clearTimeout(t); t = setTimeout(update, 60); }, { passive: true });
+          window.addEventListener('resize', update);
+          update();
+        })();
+        </script>
     </section>
 
     <section class="max-w-4xl mx-auto px-6 pb-24">
